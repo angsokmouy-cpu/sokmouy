@@ -1,0 +1,95 @@
+{
+    "products": [
+        {
+            "id": 1,
+            "name": "Laptop Dell XPS 13",
+            "price": 1200,
+            "qty" : 100,
+            "category": "Electronics",
+            "stock": 10,
+            "image":"Matcha-Milk-Tea-Takestwoeggs-sq copy.jpg "
+        },
+        {
+            "id": 2,
+            "name": "iPhone 14",
+            "price": 999,
+            "qty" : 100,
+            "category": "Electronics",
+            "stock": 15,
+            "image":"images.jpeg "
+        },
+        {
+            "id": 3,
+            "name": "Samsung Galaxy S23",
+            "price": 850,
+            "qty" : 100,
+            "category": "Electronics",
+            "stock": 20,
+            "image": "images (1).jpeg "
+        },
+        {
+            "id": 4,
+            "name": "Sony Headphones",
+            "price": 199,
+            "qty" : 100,
+            "category": "Accessories",
+            "stock": 30,
+            "image": "images (2).jpeg "
+        },
+        {
+            "id": 5,
+            "name": "Logitech Mouse",
+            "price": 25,
+            "qty" : 100,
+            "category": "Accessories",
+            "stock": 50,
+            "image": "images (3).jpeg"
+        },
+        {
+            "id": 6,
+            "name": "Mechanical Keyboard",
+            "price": 120,
+            "qty" : 100,
+            "category": "Accessories",
+            "stock": 40,
+            "image": "images (4).jpeg"
+        },
+        {
+            "id": 7,
+            "name": "HP Monitor 24\"",
+            "price": 180,
+            "qty" : 100,
+            "category": "Electronics",
+            "stock": 12,
+            "image": "images (5).jpeg "
+        },
+        {
+            "id": 8,
+            "name": "Apple Watch Series 9",
+            "price": 399,
+            "qty" : 100,
+            "category": "Electronics",
+            "stock": 18,
+            "image": "download (1).jpeg"
+        },
+        {
+            "id": 9,
+            "name": "USB-C Charger",
+            "price": 35,
+            "qty" : 100,
+            "category": "Accessories",
+            "stock": 60,
+            "image": "images (3).jpeg"
+        },
+        {
+            "id": 10,
+            "name": "External SSD 1TB",
+            "price": 150,
+            "qty" : 100,
+            "category": "Storage",
+            "stock": 25,
+            "image": "Matcha-Milk-Tea-Takestwoeggs-sq copy.jpg "
+        }
+        
+    ]  
+}
